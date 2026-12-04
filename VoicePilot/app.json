@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "VoicePilot",
+    "slug": "voicepilot",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "voicepilot",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.voicepilot.app"
+    },
+    "android": {
+      "package": "com.voicepilot.app",
+      "usesCleartextTraffic": true,
+      "googleServicesFile":"./google-services.json"
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-asset"
+    ]
+  }
+}

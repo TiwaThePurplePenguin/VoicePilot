@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1031816709326",
+    "project_id": "voicepilot-ac81a",
+    "storage_bucket": "voicepilot-ac81a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1031816709326:android:d1c1c2389fb60a3026bc9f",
+        "android_client_info": {
+          "package_name": "com.voicepilot.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCf4el0rDGQEBT2yp_8crjXv4cNwdIousY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

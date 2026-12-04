@@ -1,0 +1,1 @@
+export const colors = { blue:'#0B2B5B', blue2:'#174B8A', pale:'#EEF4FB', white:'#FFFFFF', gray:'#F4F6F8', text:'#10213A', muted:'#6B778C', green:'#20A66A', red:'#E5484D', border:'#DDE3EA', amber:'#F59E0B' };
